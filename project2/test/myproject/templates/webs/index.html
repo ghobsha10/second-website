@@ -1,0 +1,23 @@
+
+{%load static%}
+<link rel="stylesheet" href="{%static 'css/style.css'%}">
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Page</title>
+   
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to My Simple Page</h1>
+        <p>This is a simple HTML example with a button.</p>
+        <button onclick="alert('Hello! You clicked the button.')">Click Me</button>
+        
+        <h2>Hello {{name|upper}}</h2>
+        <p>Hello, I am Ali from Tanta city</p>
+        <p>Your age is {{age}}</p>
+    </div>
+</body>
+</html>
